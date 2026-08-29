@@ -1,0 +1,9 @@
+[Unit]
+Description=drb
+
+[Service]
+ExecStart=/usr/local/bin/drb
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
