@@ -1,4 +1,7 @@
 BEGIN
+	DENOTED COPYRIGHT;
+	COPYRIGHT := "(C) Copyright 2026 Larry B. Daniel, Atlanta, GA.";	
+
 	OUTPUT "Disparaging Remark Beater";
 	OUTPUT NEWLINE;
 
