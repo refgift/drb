@@ -88,7 +88,7 @@ S6:	YIELD;
 		APPLY := 0; YIELD ;
 		ACCUMULATOR := 0;
 	END
-	JUMP S1;		
+	JUMP S7;		
 
 S7:     YIELD ;                                                                                                                                                                                                
         RND := RANDOM;                                                                                                                                                                                         
